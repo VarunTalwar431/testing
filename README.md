@@ -1,2 +1,2 @@
 # testing
-we are testing in this space for our deepLearning files.
+we are now in testing mode.
